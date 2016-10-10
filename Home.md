@@ -1,1 +1,3 @@
-Welcome to the start_python wiki!
+ここではPythonの基本的な使い方を説明します．
+
+1. Pythonのインストール
