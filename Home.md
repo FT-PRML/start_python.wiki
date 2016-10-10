@@ -5,3 +5,5 @@
 1. [NumpyとPandasとscikit-learn](https://github.com/FT-PRML/start_python/wiki/Numpy%E3%81%A8Pandas%E3%81%A8scikit-learn)
 
 1. [リスト，配列，データフレームによる2次元データ](https://github.com/FT-PRML/start_python/wiki/%E3%83%AA%E3%82%B9%E3%83%88%EF%BC%8C%E9%85%8D%E5%88%97%EF%BC%8C%E3%83%87%E3%83%BC%E3%82%BF%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%81%AB%E3%82%88%E3%82%8B2%E6%AC%A1%E5%85%83%E3%83%87%E3%83%BC%E3%82%BF)
+
+1. [Pythonのfor文とリスト](https://github.com/FT-PRML/start_python/wiki/Python%E3%81%AEfor%E6%96%87%E3%81%A8%E3%83%AA%E3%82%B9%E3%83%88)
