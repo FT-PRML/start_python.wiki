@@ -17,12 +17,15 @@ import numpy as np
 これで関数を np.○○ で使うことができます．asで指定するnpなどの名前の付け方は何でもよいのですが，ほとんどのパッケージはある程度プログラマーの共通認識で決まった書き方をします．その方が，コードの可読性が高くなります．numpyの場合はnpとしてインポートするのが常識です．
 
 1. Numpy
+
 import numpy as np
 
 1. Pandas
+
 import pandas as pd
 
 1. scikit-learn
+
 import sklearn
 
 
